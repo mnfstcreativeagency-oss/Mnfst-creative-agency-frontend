@@ -1,0 +1,73 @@
+{
+  "_readme": "Brands + videos shown in the 'Our work' section.",
+  "brands": [
+    {
+      "id": "astrotalk",
+      "name": "AstroTalk",
+      "logo": "images/logos/astrotalk.svg",
+      "category": "Astrology consultation app",
+      "description": "We made 50 UGC videos for AstroTalk's marketing campaigns.",
+      "videoCount": "50",
+      "formats": ["Short-form"],
+      "aspect": "9:16",
+      "videos": [
+        { "src": "videos/Astrotalk/astro-reel-1-rakshitha-p2c.mp4", "poster": "images/posters/astrotalk/astro-reel-1-rakshitha-p2c.jpg", "title": "Rakshitha — P2C Reel", "type": "P2C UGC", "hook": "" },
+        { "src": "videos/Astrotalk/astro-talk-reel-2-podcast-rakshitha.mp4", "poster": "images/posters/astrotalk/astro-talk-reel-2-podcast-rakshitha.jpg", "title": "Rakshitha — Podcast Reel", "type": "Podcast UGC", "hook": "" },
+        { "src": "videos/Astrotalk/astro-reel-comment-3-rakshith-ov.mp4", "poster": "images/posters/astrotalk/astro-reel-comment-3-rakshith-ov.jpg", "title": "Rakshitha — Comment Reply VO", "type": "Comment Reply", "hook": "" },
+        { "src": "videos/Astrotalk/astro-reel-rakshitha-4-testimonial.mp4", "poster": "images/posters/astrotalk/astro-reel-rakshitha-4-testimonial.jpg", "title": "Rakshitha — Testimonial", "type": "Testimonial", "hook": "" },
+        { "src": "videos/Astrotalk/raviteja-replying-to-comment-astrotalk.mp4", "poster": "images/posters/astrotalk/raviteja-replying-to-comment-astrotalk.jpg", "title": "Raviteja — Comment Reply", "type": "Comment Reply", "hook": "" },
+        { "src": "videos/Astrotalk/raviteja-single-pod.mp4", "poster": "images/posters/astrotalk/raviteja-single-pod.jpg", "title": "Raviteja — Single Podcast", "type": "Podcast UGC", "hook": "" },
+        { "src": "videos/Astrotalk/raviteja-testimonial-astrotalk.mp4", "poster": "images/posters/astrotalk/raviteja-testimonial-astrotalk.jpg", "title": "Raviteja — Testimonial", "type": "Testimonial", "hook": "" }
+      ]
+    },
+    {
+      "id": "sri-mandir",
+      "name": "Sri Mandir",
+      "logo": "images/logos/sri-mandir.svg",
+      "category": "Devotional app",
+      "description": "We made high-performing UGC video campaigns in regional languages, purely focused on short-form content.",
+      "videoCount": "400+",
+      "formats": ["Short-form"],
+      "aspect": "9:16",
+      "videos": [
+        { "src": "videos/Srimandir/kalyani-gemini-2-1.mp4", "poster": "images/posters/srimandir/kalyani-gemini-2-1.jpg", "title": "Kalyani — Campaign Reel", "type": "Short-form UGC", "hook": "" },
+        { "src": "videos/Srimandir/mahesh-cancer-pc2-7.mp4", "poster": "images/posters/srimandir/mahesh-cancer-pc2-7.jpg", "title": "Mahesh — P2C Reel", "type": "P2C UGC", "hook": "" },
+        { "src": "videos/Srimandir/p2c-testimonial-nithin-2.mp4", "poster": "images/posters/srimandir/p2c-testimonial-nithin-2.jpg", "title": "Nithin — P2C Testimonial", "type": "Testimonial", "hook": "" },
+        { "src": "videos/Srimandir/shiva-pod-dup-1.mp4", "poster": "images/posters/srimandir/shiva-pod-dup-1.jpg", "title": "Shiva — Podcast Reel", "type": "Podcast UGC", "hook": "" },
+        { "src": "videos/Srimandir/smxm-27-surya-warning.mp4", "poster": "images/posters/srimandir/smxm-27-surya-warning.jpg", "title": "Surya — Hook Reel", "type": "Short-form UGC", "hook": "" },
+        { "src": "videos/Srimandir/sri-mandir-store-south-1.mp4", "poster": "images/posters/srimandir/sri-mandir-store-south-1.jpg", "title": "Sri Mandir Store — South 1", "type": "Store Campaign", "hook": "" },
+        { "src": "videos/Srimandir/sri-mandir-store-south-2.mp4", "poster": "images/posters/srimandir/sri-mandir-store-south-2.jpg", "title": "Sri Mandir Store — South 2", "type": "Store Campaign", "hook": "" },
+        { "src": "videos/Srimandir/sri-mandir-store-south-3.mp4", "poster": "images/posters/srimandir/sri-mandir-store-south-3.jpg", "title": "Sri Mandir Store — South 3", "type": "Store Campaign", "hook": "" },
+        { "src": "videos/Srimandir/sri-mandir-reel-1.mp4", "poster": "images/posters/srimandir/sri-mandir-reel-1.jpg", "title": "Sri Mandir — Regional Reel", "type": "Short-form UGC", "hook": "" },
+        { "src": "videos/Srimandir/smx-01.mp4", "poster": "images/posters/srimandir/smx-01.jpg", "title": "SMX 01", "type": "Short-form UGC", "hook": "" },
+        { "src": "videos/Srimandir/smx-3.mp4", "poster": "images/posters/srimandir/smx-3.jpg", "title": "SMX 03", "type": "Short-form UGC", "hook": "" },
+        { "src": "videos/Srimandir/smx-07.mp4", "poster": "images/posters/srimandir/smx-07.jpg", "title": "SMX 07", "type": "Short-form UGC", "hook": "" },
+        { "src": "videos/Srimandir/smxc28-1.mp4", "poster": "images/posters/srimandir/smxc28-1.jpg", "title": "SMXC 28", "type": "Short-form UGC", "hook": "" },
+        { "src": "videos/Srimandir/smxs-28.mp4", "poster": "images/posters/srimandir/smxs-28.jpg", "title": "SMXS 28", "type": "Short-form UGC", "hook": "" },
+        { "src": "videos/Srimandir/smxss-34.mp4", "poster": "images/posters/srimandir/smxss-34.jpg", "title": "SMXS 34", "type": "Short-form UGC", "hook": "" },
+        { "src": "videos/Srimandir/smx-45.mp4", "poster": "images/posters/srimandir/smx-45.jpg", "title": "SMX 45", "type": "Short-form UGC", "hook": "" },
+        { "src": "videos/Srimandir/smxms-48.mp4", "poster": "images/posters/srimandir/smxms-48.jpg", "title": "SMXM 48", "type": "Short-form UGC", "hook": "" },
+        { "src": "videos/Srimandir/smx-49.mp4", "poster": "images/posters/srimandir/smx-49.jpg", "title": "SMX 49", "type": "Short-form UGC", "hook": "" },
+        { "src": "videos/Srimandir/smxs-50.mp4", "poster": "images/posters/srimandir/smxs-50.jpg", "title": "SMXS 50", "type": "Short-form UGC", "hook": "" },
+        { "src": "videos/Srimandir/smx-56.mp4", "poster": "images/posters/srimandir/smx-56.jpg", "title": "SMX 56", "type": "Short-form UGC", "hook": "" },
+        { "src": "videos/Srimandir/smx-99.mp4", "poster": "images/posters/srimandir/smx-99.jpg", "title": "SMX 99", "type": "Short-form UGC", "hook": "" },
+        { "src": "videos/Srimandir/smx-129.mp4", "poster": "images/posters/srimandir/smx-129.jpg", "title": "SMX 129", "type": "Short-form UGC", "hook": "" },
+        { "src": "videos/Srimandir/t06-1.mp4", "poster": "images/posters/srimandir/t06-1.jpg", "title": "T06 Campaign Reel", "type": "Short-form UGC", "hook": "" }
+      ]
+    },
+    {
+      "id": "cars24",
+      "name": "Cars24",
+      "logo": "images/logos/cars24.svg",
+      "category": "Used-car marketplace",
+      "description": "We made high-quality branding videos that reflect their brand and unique identity.",
+      "videoCount": "",
+      "formats": ["Long-form"],
+      "aspect": "16:9",
+      "videos": [
+        { "src": "videos/Cars24/cars24-1.mp4", "poster": "images/posters/cars24/cars24-1.jpg", "title": "Cars24 — Brand Film 1", "type": "Long-form Branding", "hook": "" },
+        { "src": "videos/Cars24/cars24-2.mp4", "poster": "images/posters/cars24/cars24-2.jpg", "title": "Cars24 — Brand Film 2", "type": "Long-form Branding", "hook": "" }
+      ]
+    }
+  ]
+}

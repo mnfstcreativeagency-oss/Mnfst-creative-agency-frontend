@@ -1,0 +1,65 @@
+{
+  "_readme": "Brands + videos shown in the 'Our work' section. Add a brand = add an object to 'brands'. Add a video = add an object to that brand's 'videos'. Paths without http(s):// are relative to the /public folder (e.g. images/posters/x.jpg). Video 'src' that is not a full URL is joined to VIDEO_BASE_URL in data/content.js. Anything in [ADD: ...] is a placeholder that shows highlighted on the page until you replace it.",
+  "brands": [
+    {
+      "id": "astrotalk",
+      "name": "AstroTalk",
+      "logo": "images/logos/astrotalk.svg",
+      "category": "Astrology consultation app",
+      "description": "[ADD: what we made for AstroTalk, e.g. creator testimonials and app walkthroughs for install campaigns]",
+      "videoCount": "[ADD: number of videos]",
+      "formats": ["[ADD: format]", "[ADD: format]"],
+      "videos": [
+        { "src": "videos/sample-astrotalk.mp4", "poster": "images/posters/astrotalk-1.jpg", "title": "AstroTalk sample 1", "type": "[ADD: video type]", "hook": "[ADD: opening hook line]" },
+        { "src": "videos/sample-astrotalk.mp4", "poster": "images/posters/astrotalk-2.jpg", "title": "AstroTalk sample 2", "type": "[ADD: video type]", "hook": "" },
+        { "src": "videos/sample-astrotalk.mp4", "poster": "images/posters/astrotalk-3.jpg", "title": "AstroTalk sample 3", "type": "[ADD: video type]", "hook": "" },
+        { "src": "videos/sample-astrotalk.mp4", "poster": "images/posters/astrotalk-4.jpg", "title": "AstroTalk sample 4", "type": "[ADD: video type]", "hook": "" }
+      ]
+    },
+    {
+      "id": "sri-mandir",
+      "name": "Sri Mandir",
+      "logo": "images/logos/sri-mandir.svg",
+      "category": "Devotional app",
+      "description": "[ADD: what we made for Sri Mandir, e.g. regional-language creator videos for performance campaigns]",
+      "videoCount": "400+",
+      "formats": ["[ADD: format]", "[ADD: format]"],
+      "videos": [
+        { "src": "videos/sample-sri-mandir.mp4", "poster": "images/posters/sri-mandir-1.jpg", "title": "Sri Mandir sample 1", "type": "[ADD: video type]", "hook": "[ADD: opening hook line]" },
+        { "src": "videos/sample-sri-mandir.mp4", "poster": "images/posters/sri-mandir-2.jpg", "title": "Sri Mandir sample 2", "type": "[ADD: video type]", "hook": "" },
+        { "src": "videos/sample-sri-mandir.mp4", "poster": "images/posters/sri-mandir-3.jpg", "title": "Sri Mandir sample 3", "type": "[ADD: video type]", "hook": "" },
+        { "src": "videos/sample-sri-mandir.mp4", "poster": "images/posters/sri-mandir-4.jpg", "title": "Sri Mandir sample 4", "type": "[ADD: video type]", "hook": "" }
+      ]
+    },
+    {
+      "id": "cars24",
+      "name": "Cars24",
+      "logo": "images/logos/cars24.svg",
+      "category": "Used-car marketplace",
+      "description": "[ADD: what we made for Cars24]",
+      "videoCount": "[ADD: number of videos]",
+      "formats": ["[ADD: format]", "[ADD: format]"],
+      "videos": [
+        { "src": "videos/sample-cars24.mp4", "poster": "images/posters/cars24-1.jpg", "title": "Cars24 sample 1", "type": "[ADD: video type]", "hook": "[ADD: opening hook line]" },
+        { "src": "videos/sample-cars24.mp4", "poster": "images/posters/cars24-2.jpg", "title": "Cars24 sample 2", "type": "[ADD: video type]", "hook": "" },
+        { "src": "videos/sample-cars24.mp4", "poster": "images/posters/cars24-3.jpg", "title": "Cars24 sample 3", "type": "[ADD: video type]", "hook": "" },
+        { "src": "videos/sample-cars24.mp4", "poster": "images/posters/cars24-4.jpg", "title": "Cars24 sample 4", "type": "[ADD: video type]", "hook": "" }
+      ]
+    },
+    {
+      "id": "pixel-planet",
+      "name": "Pixel Planet",
+      "logo": "images/logos/pixel-planet.svg",
+      "category": "[ADD: category]",
+      "description": "[ADD: what we made for Pixel Planet]",
+      "videoCount": "[ADD: number of videos]",
+      "formats": ["[ADD: format]", "[ADD: format]"],
+      "videos": [
+        { "src": "videos/sample-pixel-planet.mp4", "poster": "images/posters/pixel-planet-1.jpg", "title": "Pixel Planet sample 1", "type": "[ADD: video type]", "hook": "[ADD: opening hook line]" },
+        { "src": "videos/sample-pixel-planet.mp4", "poster": "images/posters/pixel-planet-2.jpg", "title": "Pixel Planet sample 2", "type": "[ADD: video type]", "hook": "" },
+        { "src": "videos/sample-pixel-planet.mp4", "poster": "images/posters/pixel-planet-3.jpg", "title": "Pixel Planet sample 3", "type": "[ADD: video type]", "hook": "" },
+        { "src": "videos/sample-pixel-planet.mp4", "poster": "images/posters/pixel-planet-4.jpg", "title": "Pixel Planet sample 4", "type": "[ADD: video type]", "hook": "" }
+      ]
+    }
+  ]
+}

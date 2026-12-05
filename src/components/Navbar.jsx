@@ -32,6 +32,7 @@ const Navbar = () => {
         { title: 'Home', href: '/' },
         { title: 'About', href: '/about' },
         { title: 'Our Services', href: '/ourservices' },
+        { title: 'UGC', href: '/ugc' },
         { title: 'Academy', href: '/academy' },
         { title: 'Join Us', href: '/join' },
     ];

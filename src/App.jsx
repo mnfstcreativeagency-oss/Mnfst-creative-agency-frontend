@@ -11,12 +11,14 @@ import ContactPage from './pages/ContactPage';
 import Navbar from './components/Navbar';
 import About from './components/About';
 import OurServices from './pages/OurServices';
+import UGC from './pages/UGC';
 
 import FloatingContact from './components/FloatingContact';
 import SpotlightCursor from './components/SpotlightCursor';
 
 function App() {
   const location = useLocation();
+  const isUgcPage = location.pathname === '/ugc' || location.pathname === '/ugc-brands';
 
   return (
     <>
@@ -24,12 +26,20 @@ function App() {
       {/* Global Components */}
       <ThemeToggle />
       <Navbar />
-      <FloatingContact />
+      {isUgcPage ? (
+        <div className="hidden min-[900px]:block">
+          <FloatingContact />
+        </div>
+      ) : (
+        <FloatingContact />
+      )}
       <AnimatePresence mode="wait">
         <Routes location={location} key={location.pathname}>
           <Route path="/" element={<Home />} />
           <Route path="/about" element={<About />} />
           <Route path="/ourservices" element={<OurServices />} />
+          <Route path="/ugc" element={<UGC />} />
+          <Route path="/ugc-brands" element={<UGC />} />
           <Route path="/service/:id" element={<ServiceDetail />} />
           <Route path="/faqs" element={<FAQPage />} />
           <Route path="/academy" element={<Academy />} />
