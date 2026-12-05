@@ -16,7 +16,7 @@ export const config = {
   whatsappNumber: '919502183045', // +91 95021 83045
   whatsappMessage: "Hi MNFST, I'd like to talk about UGC videos for my brand.",
 
-  email: 'hello@mnfst.agency',
+  email: 'mnfst.creativeagency@gmail.com',
   instagramUrl: 'https://www.instagram.com/mnfst.ca',
   mainSiteUrl: 'https://www.mnfst.in',
 
